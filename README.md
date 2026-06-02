@@ -1,4 +1,4 @@
-# Bookstore Users API
+#  Users API
 
 A simple NestJS project built to practice the core concepts of NestJS and REST APIs.
 
